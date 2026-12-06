@@ -1,0 +1,15 @@
+# Build outputs & IDE files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
+
+# Local secrets, design archives & database binary backups
+appsettings.Development.json
+*.bacpac
+*.asta
+
